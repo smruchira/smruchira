@@ -32,10 +32,10 @@ I prioritise **remote-first opportunities** that accommodate my mobility require
 
 ## Current Focus
 
-- Building IoMT test environments with **Raspberry Pi and ESP32**
-- Exploring machine-learning-assisted analysis using **HIDS and NIDS telemetry**
-- Creating security and productivity automation with **Python and locally hosted LLMs**
-- Designing secure, offline-resilient software for practical business environments
+- Developing **Popylabs ERP**, a multi-tenant platform for small and medium businesses
+- Building an **offline-first point-of-sale (POS) system** for Windows
+- Working with **large language models (LLMs)**, including locally hosted models and LLM security
+- Building my skills in **cyber security**, mainly threat intelligence and security automation
 
 ## Experience
 
