@@ -2,7 +2,7 @@
 
 # Ruchira Senevirathne
 
-### Cybersecurity Undergraduate · Security Automation Builder · Co-Founder & Technology Lead
+### Cyber Security Intern Candidate · Security Automation Builder · Co-Founder & Technology Lead
 
 Building practical systems across **cybersecurity, AI/LLM security, IoMT, software-defined networking, embedded engineering, and secure web applications**.
 
@@ -15,9 +15,9 @@ Building practical systems across **cybersecurity, AI/LLM security, IoMT, softwa
 
 ## About Me
 
-I am a final-semester **BSc (Hons) in Information Technology specialising in Cyber Security** undergraduate at SLIIT, with academic completion expected in November 2026 and graduation expected in 2027.
+I have completed my academic work for a **BSc (Hons) in Information Technology specialising in Cyber Security** at SLIIT, with graduation expected in 2027.
 
-I currently work remotely as an **Information Security Intern at HashX**, contributing to confidential internal cybersecurity research and automation. I am also the **Co-Founder and Technology Lead of Popylabs**, a venture that began operations in January 2020 and was formally incorporated as a private limited company in January 2025. I created the company name and built its technology stack, including its website, internal systems, web applications, and ERP platform.
+I worked remotely as an **Information Security Intern at HashX** from March to October 2026, contributing to confidential internal cybersecurity research and automation. I am also the **Co-Founder and Technology Lead of Popylabs**, a venture that began operations in January 2020 and was formally incorporated as a private limited company in January 2025. I created the company name and built its technology stack, including its website, internal systems, web applications, and ERP platform.
 
 My work combines security engineering with hands-on development. I am particularly interested in:
 
@@ -32,7 +32,6 @@ I prioritise **remote-first opportunities** that accommodate my mobility require
 
 ## Current Focus
 
-- Developing **Secure-MediNet**, an SDN-based edge gateway for behavioural anomaly detection in Internet of Medical Things environments
 - Building IoMT test environments with **Raspberry Pi and ESP32**
 - Exploring machine-learning-assisted analysis using **HIDS and NIDS telemetry**
 - Creating security and productivity automation with **Python and locally hosted LLMs**
@@ -41,9 +40,9 @@ I prioritise **remote-first opportunities** that accommodate my mobility require
 ## Experience
 
 ### Information Security Intern · HashX
-**Remote · March 2026 to Present**
+**Remote · March 2026 to October 2026**
 
-Contributing to confidential internal cybersecurity research and automation. My work involves Python-based workflows, public-source intelligence, local AI tooling, command-line automation, analysis, and structured reporting.
+Contributing to confidential internal cybersecurity research and automation. My work involved Python-based workflows, public-source intelligence, local AI tooling, command-line automation, analysis, and structured reporting.
 
 > Project-sensitive details are intentionally excluded from public repositories and profiles.
 
